@@ -1,8 +1,8 @@
 # 南科大 3D 沙盒
 
-漫游南科大校园，或在虚构片场体验影视特效。
+漫游南科大校园，在虚构片场体验特效。
 
-<a href="https://bruce666-ppp.github.io/SUSTech-3D-Sandbox/"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20%E7%AB%8B%E5%8D%B3%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-087F68?style=for-the-badge" alt="🎮 立即在线体验" height="42"></a>
+<a href="https://bruce666-ppp.github.io/SUSTech-3D-Sandbox/"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20%E7%AB%8B%E5%8D%B3%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-087F68?style=for-the-badge" alt="🎮 立即在线体验" width="164"></a>
 
 浏览器打开即玩，无需安装。 · Runs in your browser, no installation required.
 
