@@ -1,5 +1,11 @@
 # SUSTech 3D Sandbox
 
+Explore SUSTech’s campus in 3D or try cinematic effects on a fictional film set.
+
+<a href="https://bruce666-ppp.github.io/SUSTech-3D-Sandbox/"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20Launch%20Live%20Demo-087F68?style=for-the-badge" alt="🎮 Launch Live Demo" height="42"></a>
+
+Runs in your browser, no installation required. · 浏览器打开即玩，无需安装。
+
 [简体中文](README.zh-CN.md) · [Campus Explorer](https://bruce666-ppp.github.io/SUSTech-3D-Sandbox/) · [Effects Sandbox](https://bruce666-ppp.github.io/SUSTech-3D-Sandbox/#sandbox) · [Data and licenses](DATA-SOURCES.md)
 
 ## Campus Explorer
